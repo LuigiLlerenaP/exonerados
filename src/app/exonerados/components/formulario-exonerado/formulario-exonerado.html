@@ -1,0 +1,45 @@
+<app-contenedor>
+  <form class="flex flex-column gap-3">
+
+    <div class="formgrid grid m-0">
+
+      <div class="field col-12 md:col-4">
+        <label for="identificacion" class="font-medium text-700">Identificación</label>
+        <input id="identificacion" type="text" disabled value="1712345678"
+          class="text-base text-color surface-200 p-2 border border-solid surface-border border-round outline-none w-full opacity-70 cursor-not-allowed">
+      </div>
+
+      <div class="field col-12 md:col-8">
+        <label for="nombre" class="font-medium text-700">Nombre Usuario</label>
+        <input id="nombre" type="text" disabled value="Usuario de Prueba"
+          class="text-base text-color surface-200 p-2 border border-solid surface-border border-round outline-none w-full opacity-70 cursor-not-allowed">
+      </div>
+
+      <div class="field col-12 md:col-4">
+        <label for="canal" class="font-medium text-700">Canal</label>
+        <select id="canal"
+          class="w-full text-base text-color surface-overlay p-2 border border-solid surface-border border-round outline-none focus:border-green-800 transition-colors cursor-pointer"
+          style="appearance: auto">
+          <option value="sms">SMS</option>
+          <option value="email">Email</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="flex justify-content-end align-items-center gap-3 mt-3 pt-3 border-top-1 surface-border">
+
+      <button type="button"
+        class="bg-transparent text-green-800 font-medium px-4 py-2 border-none border-round cursor-pointer transition-colors hover:surface-200">
+        Limpiar
+      </button>
+
+      <button type="button"
+        class="bg-green-800 border-green-800 text-white font-medium px-4 py-2 border border-solid border-round cursor-pointer transition-all transition-duration-200 hover:bg-green-900 hover:border-green-900 active:bg-green-900 active:border-green-900 flex align-items-center gap-2 shadow-1">
+        <span>Guardar</span>
+      </button>
+
+    </div>
+
+  </form>
+</app-contenedor>

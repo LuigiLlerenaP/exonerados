@@ -1,0 +1,43 @@
+<div class="flex flex-column md:flex-row align-items-center justify-content-between w-full mt-2">
+
+  <span class="text-sm text-500 mb-1 md:mb-0 text-center md:text-left w-full md:w-auto">
+    Mostrando del
+    <span class="font-medium text-green-800">{{ registroInicial | number }}</span> al
+    <span class="font-medium text-green-800">{{ registroFinal | number }}</span> de
+    <span class="font-medium text-green-800">{{ totalRegistros() | number }}</span> resultados
+  </span>
+
+  <div class="flex align-items-center gap-1 w-full md:w-auto">
+
+    <button type="button" (click)="cambiarPagina(paginaActual() - 1)" [disabled]="paginaActual() === 1"
+      class="px-2 py-2 flex align-items-center justify-content-center bg-transparent border-none border-bottom-2 border-transparent transition-colors cursor-pointer m-0"
+      [class]="paginaActual() === 1 ? 'text-300 cursor-auto' : 'text-700 hover:surface-100'">
+      << </button>
+
+        @for (item of paginasAMostrar; track $index) {
+
+        @if (item === '...') {
+        <span
+          class="px-2 py-2 flex align-items-center justify-content-center bg-transparent border-none border-bottom-2 border-transparent text-500 font-bold m-0">
+          ...
+        </span>
+        } @else {
+        <button type="button" (click)="cambiarPagina(+item)"
+          class="px-3 py-2 flex align-items-center justify-content-center border-none border-bottom-2 font-semibold text-sm transition-colors cursor-pointer m-0"
+          [class]="paginaActual() === item
+            ? 'border-green-700 text-green-800 cursor-default'
+            : 'border-transparent bg-transparent text-700 hover:surface-100'">
+          {{ item | number }}
+        </button>
+        }
+
+        }
+
+        <button type="button" (click)="cambiarPagina(paginaActual() + 1)" [disabled]="paginaActual() === totalPaginas()"
+          class="px-2 py-2 flex align-items-center justify-content-center bg-transparent border-none border-bottom-2 border-transparent transition-colors cursor-pointer m-0"
+          [class]="paginaActual() === totalPaginas() ? 'text-300 cursor-auto' : 'text-700 hover:surface-100'">
+          >>
+        </button>
+
+  </div>
+</div>

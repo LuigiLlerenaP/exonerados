@@ -1,0 +1,21 @@
+<nav class="flex align-items-center justify-content-between px-4 py-3">
+
+  <div class="font-bold text-xl text-green-800">App</div>
+
+  <ul class="flex align-items-center gap-2 m-0 p-0 list-none">
+    <li>
+      <a routerLink="/exonerados" routerLinkActive="bg-green-800 text-green-100 font-bold"
+        class="text-700 no-underline font-medium hover:text-green-900 hover:bg-green-200 transition-colors transition-duration-150 px-4 py-2 border-round-lg cursor-pointer block">
+        Exonerados
+      </a>
+    </li>
+    <li>
+      <a routerLink="" routerLinkActive="bg-green-800 text-green-100 font-bold"
+        [routerLinkActiveOptions]="{exact: true}"
+        class="text-700 no-underline font-medium hover:text-green-900 hover:bg-green-200 transition-colors transition-duration-150 px-4 py-2 border-round-lg cursor-pointer block">
+        Panel
+      </a>
+    </li>
+  </ul>
+
+</nav>

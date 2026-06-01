@@ -1,0 +1,21 @@
+<div class="flex flex-column h-full">
+
+  <section class="flex align-items-center gap-4 border-bottom-1 surface-border mb-4 px-2">
+
+    <a routerLink="individual" routerLinkActive="text-green-700 border-green-700 font-bold"
+      class="text-600 no-underline pb-3 border-bottom-2 border-transparent hover:text-green-700 transition-colors cursor-pointer">
+      Gestión Individual
+    </a>
+
+    <a routerLink="masiva" routerLinkActive="text-green-700 border-green-700 font-bold"
+      class="text-600 no-underline pb-3 border-bottom-2 border-transparent hover:text-green-700 transition-colors cursor-pointer">
+      Gestión Masiva
+    </a>
+
+  </section>
+
+  <section class="grow">
+    <router-outlet></router-outlet>
+  </section>
+
+</div>

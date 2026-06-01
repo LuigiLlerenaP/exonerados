@@ -1,0 +1,8 @@
+<div class="flex flex-column gap-4">
+  <buscar-cliente />
+  @if (clienteEncontrado()) {
+  <div class="fadein animation-duration-500">
+    <formulario-exonerado />
+  </div>
+  }
+</div>

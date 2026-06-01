@@ -1,0 +1,35 @@
+<app-contenedor>
+  <div class="field flex flex-column gap-2 m-0 w-full">
+
+    <label class="block m-0 text-base font-medium text-900 p-1">
+      Consultar Exonerados
+    </label>
+
+    <div class="flex flex-column md:flex-row align-items-center gap-2 w-full">
+
+      <div class="w-full grow">
+        <input id="fechaDesde" type="date"
+          class="text-base text-color surface-overlay p-2 border border-solid surface-border border-round appearance-none outline-none focus:border-green-800 w-full transition-colors m-0"
+          title="Fecha de inicio">
+      </div>
+
+      <div class="w-full grow">
+        <input id="fechaHasta" type="date"
+          class="text-base text-color surface-overlay p-2 border border-solid surface-border border-round appearance-none outline-none focus:border-green-800 w-full transition-colors m-0"
+          title="Fecha de fin">
+      </div>
+
+      <button type="button"
+        class="bg-green-800 border-green-800 text-white font-medium px-4 py-2 border border-solid border-round cursor-pointer transition-all transition-duration-200 hover:bg-green-900 hover:border-green-900 active:bg-green-900 active:border-green-900 flex align-items-center justify-content-center gap-2 shadow-1 w-full md:w-auto m-0">
+
+        <span>Buscar</span>
+      </button>
+
+    </div>
+
+    <small id="fechas-help" class="block m-0 text-sm text-600">
+      Seleccione la fecha de inicio y la fecha de fin para acotar su búsqueda.
+    </small>
+
+  </div>
+</app-contenedor>
