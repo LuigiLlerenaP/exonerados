@@ -11,10 +11,11 @@ import { FormularioExonerado } from '../../components/formulario-exonerado/formu
   },
 })
 export class Individual {
-  search() {
-    this.clienteEncontrado.update((c) => !c);
+  clienteEncontrado = signal<boolean>(true);
+
+  buscarCliente(identificacion: string) {
+    console.log({ Padre: identificacion });
   }
-  clienteEncontrado = signal<boolean>(false);
 }
 
 export default Individual;

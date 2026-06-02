@@ -4,5 +4,11 @@
             "externalTemplate": true,
             "skipStyle": true
         }
-    }
+    },
+    "cSpell.words": [
+        "cedula",
+        "maxlength",
+        "numeros",
+        "Validacion"
+    ]
 }

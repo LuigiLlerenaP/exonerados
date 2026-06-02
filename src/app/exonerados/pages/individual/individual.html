@@ -1,5 +1,5 @@
 <div class="flex flex-column gap-4">
-  <buscar-cliente />
+  <buscar-cliente (onClickBuscarCliente)="buscarCliente($event)" />
   @if (clienteEncontrado()) {
   <div class="fadein animation-duration-500">
     <formulario-exonerado />
